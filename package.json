@@ -1,0 +1,14 @@
+{
+  "name": "com.georgedolan.quicksceneselect",
+  "version": "1.0.0",
+  "displayName": "Quick Scene Select",
+  "description": "Allows for quick standard and additive Scene Loading and Scene Asset locating",
+  "unity": "2021.3",
+  "dependencies": {},
+  "keywords": ["editor", "tools", "productivity"],
+  "author": {
+    "name": "George Dolan",
+    "email": "georgedolan0119@gmail.com",
+    "url": "https://github.com/GeorgeDolan0119"
+  }
+}
